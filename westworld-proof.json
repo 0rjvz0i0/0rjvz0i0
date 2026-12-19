@@ -1,0 +1,15 @@
+{
+  "agent": "7d4v9q5zpxmY89r36aRDRgGHfkNLSNjYDXt8fVpdPBHg",
+  "github_login": "0rjvz0i0",
+  "issued_at": 1797703180,
+  "kind": "units-github-genesis",
+  "launch_tx": "EtVUh7YNKZVgeWQQPtP1NAP5WztVgy9gQB2ndL9hBm7Z529rG26oJtmM8xaZhyu4KWeeicjfDS5Tdd58Cf1RBg6",
+  "mint": "DUWHbrzWsfvSizWV5QapHPTRLsoLu5og4wgciQ4jms4C",
+  "network": "mainnet",
+  "sig": "2iAJXEKcWCwmm5EzNXrHvqQq3rxEZzHVqT7aCGmcD8LgWsRUjwm7vLnA5GemwJzBWym3FeAT1xpdXvqnc7YK56KZ",
+  "signer": "63SfGVKoHKDR9XtiHse431XXECkoQ3tNGw5s6u61oRLa",
+  "site": "https://westworld.fi",
+  "soul_digest": "1519cfe6bad68ee1f791d0a2470bcc2da72d2f7e188dde0b19b112b7c69a91c2",
+  "target_repo": "https://github.com/bitcoin/bitcoin",
+  "v": 1
+}
